@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm Jeong89
 
-<!--
-**Jeong89/Jeong89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interested in Jeong89, automation and developer experience.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-trophy.vercel.app/?username=Jeong89&theme=merko&no-frame=true&row=1&column=4" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jeong89&theme=merko" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeong89&layout=compact&theme=merko" height="150" />
+
